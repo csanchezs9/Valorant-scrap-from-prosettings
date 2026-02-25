@@ -1,0 +1,7274 @@
+{
+  "source": "https://prosettings.net/lists/valorant/",
+  "generatedAt": "2026-02-24T23:23:55.264573",
+  "players": [
+    {
+      "team": "Edward Gaming",
+      "player": "ZmjjKK",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 1.5,
+      "resolution": "",
+      "resultsScore": 98
+    },
+    {
+      "team": "Edward Gaming",
+      "player": "Smoggy",
+      "hz": 2000.0,
+      "dpi": 800.0,
+      "sens": 0.31,
+      "edpi": 248.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4080 Super",
+      "resultsScore": 98
+    },
+    {
+      "team": "Edward Gaming",
+      "player": "CHICHOO",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.21,
+      "edpi": 168.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 98
+    },
+    {
+      "team": "Edward Gaming",
+      "player": "nobody",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.26,
+      "edpi": 208.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 98
+    },
+    {
+      "team": "Edward Gaming",
+      "player": "hfmi0dzjc9z7",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.363,
+      "edpi": 290.4,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 98
+    },
+    {
+      "team": "Edward Gaming",
+      "player": "CB",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.355,
+      "edpi": 284.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 98
+    },
+    {
+      "team": "Team Heretics",
+      "player": "benjyfishy",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.283,
+      "edpi": 226.4,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3090",
+      "resultsScore": 95
+    },
+    {
+      "team": "Team Heretics",
+      "player": "SirMaza",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.5,
+      "edpi": 200.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 5080",
+      "resultsScore": 95
+    },
+    {
+      "team": "Team Heretics",
+      "player": "Boo",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.29,
+      "edpi": 232.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080",
+      "resultsScore": 95
+    },
+    {
+      "team": "Team Heretics",
+      "player": "RieNs",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.27,
+      "edpi": 216.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": 95
+    },
+    {
+      "team": "Team Heretics",
+      "player": "Wo0t",
+      "hz": 4000.0,
+      "dpi": 500.0,
+      "sens": 0.5,
+      "edpi": 250.0,
+      "scopedSens": 0.9,
+      "resolution": "",
+      "resultsScore": 95
+    },
+    {
+      "team": "Team Heretics",
+      "player": "ComeBack",
+      "hz": 2000.0,
+      "dpi": 800.0,
+      "sens": 0.45,
+      "edpi": 360.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 95
+    },
+    {
+      "team": "Gen.G",
+      "player": "t3xture",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.45,
+      "edpi": 360.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080 Ti",
+      "resultsScore": 93
+    },
+    {
+      "team": "Gen.G",
+      "player": "Lakia",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080 Super",
+      "resultsScore": 93
+    },
+    {
+      "team": "Gen.G",
+      "player": "Foxy9",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.314,
+      "edpi": 251.2,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 93
+    },
+    {
+      "team": "Gen.G",
+      "player": "Karon",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.2,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 93
+    },
+    {
+      "team": "Gen.G",
+      "player": "ZynX",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.25,
+      "edpi": 200.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 93
+    },
+    {
+      "team": "Leviatan",
+      "player": "kiNgg",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "GTX 1070",
+      "resultsScore": 87
+    },
+    {
+      "team": "Leviatan",
+      "player": "spikeziN",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.24,
+      "edpi": 192.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": 87
+    },
+    {
+      "team": "Leviatan",
+      "player": "Sato",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.2,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 87
+    },
+    {
+      "team": "Leviatan",
+      "player": "pxs",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.2,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 87
+    },
+    {
+      "team": "G2 Esports",
+      "player": "trent",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.16,
+      "edpi": 256.0,
+      "scopedSens": 1.009,
+      "resolution": "",
+      "resultsScore": 81
+    },
+    {
+      "team": "G2 Esports",
+      "player": "babybay",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.2,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080",
+      "resultsScore": 81
+    },
+    {
+      "team": "G2 Esports",
+      "player": "leaf",
+      "hz": 2000.0,
+      "dpi": 1600.0,
+      "sens": 0.08,
+      "edpi": 128.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 5080",
+      "resultsScore": 81
+    },
+    {
+      "team": "G2 Esports",
+      "player": "Shanks",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.22,
+      "edpi": 176.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3070",
+      "resultsScore": 81
+    },
+    {
+      "team": "G2 Esports",
+      "player": "valyn",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.15,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 5080",
+      "resultsScore": 81
+    },
+    {
+      "team": "G2 Esports",
+      "player": "JonahP",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.5,
+      "edpi": 200.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 5080",
+      "resultsScore": 81
+    },
+    {
+      "team": "G2 Esports",
+      "player": "jawgemo",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.115,
+      "edpi": 184.0,
+      "scopedSens": 1.1,
+      "resolution": "RTX 4090",
+      "resultsScore": 81
+    },
+    {
+      "team": "Fnatic",
+      "player": "Alfajer",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.45,
+      "edpi": 180.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2060 Super",
+      "resultsScore": 78
+    },
+    {
+      "team": "Fnatic",
+      "player": "crashies",
+      "hz": 8000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 0.875,
+      "resolution": "RTX 5080",
+      "resultsScore": 78
+    },
+    {
+      "team": "Fnatic",
+      "player": "Boaster",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.24,
+      "edpi": 192.0,
+      "scopedSens": 1.0,
+      "resolution": "RX 6900 XT",
+      "resultsScore": 78
+    },
+    {
+      "team": "Fnatic",
+      "player": "PROD",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.52,
+      "edpi": 416.0,
+      "scopedSens": 1.1,
+      "resolution": "RTX 3080 Ti",
+      "resultsScore": 78
+    },
+    {
+      "team": "Fnatic",
+      "player": "kaajak",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.09,
+      "edpi": 144.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 5080",
+      "resultsScore": 78
+    },
+    {
+      "team": "DRX",
+      "player": "MaKo",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.48,
+      "edpi": 192.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 84
+    },
+    {
+      "team": "DRX",
+      "player": "Lothar",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.2,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3090",
+      "resultsScore": 84
+    },
+    {
+      "team": "DRX",
+      "player": "BeYN",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.4,
+      "edpi": 160.0,
+      "scopedSens": 0.9,
+      "resolution": "",
+      "resultsScore": 84
+    },
+    {
+      "team": "DRX",
+      "player": "HYUNMIN",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.4,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 84
+    },
+    {
+      "team": "DRX",
+      "player": "free1ng",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.4,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 84
+    },
+    {
+      "team": "DRX",
+      "player": "Flicker",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 0.9,
+      "resolution": "",
+      "resultsScore": 84
+    },
+    {
+      "team": "Sentinels",
+      "player": "johnqt",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.2,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 90
+    },
+    {
+      "team": "Sentinels",
+      "player": "tarik",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.471,
+      "edpi": 376.8,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4090 Gaming X Trio",
+      "resultsScore": 90
+    },
+    {
+      "team": "Sentinels",
+      "player": "aceu",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.2,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3090 Ti",
+      "resultsScore": 90
+    },
+    {
+      "team": "Sentinels",
+      "player": "N4RRATE",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.16,
+      "edpi": 256.0,
+      "scopedSens": 0.825,
+      "resolution": "RTX 5080",
+      "resultsScore": 90
+    },
+    {
+      "team": "Sentinels",
+      "player": "reduxx",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.15,
+      "edpi": 240.0,
+      "scopedSens": 0.743,
+      "resolution": "RTX 5080",
+      "resultsScore": 90
+    },
+    {
+      "team": "Sentinels",
+      "player": "cortezia",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.14,
+      "edpi": 112.0,
+      "scopedSens": 0.7,
+      "resolution": "",
+      "resultsScore": 90
+    },
+    {
+      "team": "Sentinels",
+      "player": "Kyu",
+      "hz": 2000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 5080",
+      "resultsScore": 90
+    },
+    {
+      "team": "Paper Rex",
+      "player": "f0rsakeN",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.645,
+      "edpi": 516.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4060 Ti",
+      "resultsScore": 87
+    },
+    {
+      "team": "Paper Rex",
+      "player": "something",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.58,
+      "edpi": 464.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 5080",
+      "resultsScore": 87
+    },
+    {
+      "team": "Paper Rex",
+      "player": "Jinggg",
+      "hz": 2000.0,
+      "dpi": 1600.0,
+      "sens": 0.195,
+      "edpi": 312.0,
+      "scopedSens": 1.1,
+      "resolution": "RTX 4090",
+      "resultsScore": 87
+    },
+    {
+      "team": "Paper Rex",
+      "player": "d4v41",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.13,
+      "edpi": 208.0,
+      "scopedSens": 1.15,
+      "resolution": "RTX 5080",
+      "resultsScore": 87
+    },
+    {
+      "team": "Paper Rex",
+      "player": "cgrs",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.66,
+      "edpi": 264.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 87
+    },
+    {
+      "team": "100 Thieves",
+      "player": "Cryocells",
+      "hz": 8000.0,
+      "dpi": 800.0,
+      "sens": 0.16,
+      "edpi": 128.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3070",
+      "resultsScore": 78
+    },
+    {
+      "team": "100 Thieves",
+      "player": "Asuna",
+      "hz": 1000.0,
+      "dpi": 1400.0,
+      "sens": 0.26,
+      "edpi": 364.0,
+      "scopedSens": 0.7,
+      "resolution": "RTX 3090",
+      "resultsScore": 78
+    },
+    {
+      "team": "100 Thieves",
+      "player": "bang",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.32,
+      "edpi": 256.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 5080",
+      "resultsScore": 78
+    },
+    {
+      "team": "100 Thieves",
+      "player": "Nadeshot",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.35,
+      "edpi": 280.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 78
+    },
+    {
+      "team": "100 Thieves",
+      "player": "lidyuh",
+      "hz": null,
+      "dpi": 800.0,
+      "sens": 0.24,
+      "edpi": 192.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": 78
+    },
+    {
+      "team": "100 Thieves",
+      "player": "timotino",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.141,
+      "edpi": 225.6,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 78
+    },
+    {
+      "team": "G2 Gozen",
+      "player": "mimi",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.27,
+      "edpi": 216.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3070",
+      "resultsScore": null
+    },
+    {
+      "team": "LOUD",
+      "player": "pANcada",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.14,
+      "edpi": 224.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4070 Ti",
+      "resultsScore": 82
+    },
+    {
+      "team": "LOUD",
+      "player": "cauanzin",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.12,
+      "edpi": 192.0,
+      "scopedSens": 0.77,
+      "resolution": "RTX 4070 Ti",
+      "resultsScore": 82
+    },
+    {
+      "team": "LOUD",
+      "player": "Virtyy",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.39,
+      "edpi": 312.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3070 Ti",
+      "resultsScore": 82
+    },
+    {
+      "team": "LOUD",
+      "player": "RobbieBk",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.24,
+      "edpi": 192.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 82
+    },
+    {
+      "team": "LOUD",
+      "player": "Lukxo",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 0.85,
+      "resolution": "",
+      "resultsScore": 82
+    },
+    {
+      "team": "FUT Esports",
+      "player": "ScreaM",
+      "hz": 4000.0,
+      "dpi": 400.0,
+      "sens": 0.785,
+      "edpi": 314.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080",
+      "resultsScore": 80
+    },
+    {
+      "team": "FUT Esports",
+      "player": "Nivera",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.173,
+      "edpi": 138.4,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080",
+      "resultsScore": 80
+    },
+    {
+      "team": "FUT Esports",
+      "player": "AtaKaptan",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.28,
+      "edpi": 224.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4070 Ti",
+      "resultsScore": 80
+    },
+    {
+      "team": "FUT Esports",
+      "player": "MrFalin",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.42,
+      "edpi": 336.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080",
+      "resultsScore": 80
+    },
+    {
+      "team": "FUT Esports",
+      "player": "qRaxs",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.6,
+      "edpi": 480.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 80
+    },
+    {
+      "team": "FUT Esports",
+      "player": "yetujey",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.7,
+      "edpi": 560.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 80
+    },
+    {
+      "team": "FUT Esports",
+      "player": "xeus",
+      "hz": 2000.0,
+      "dpi": 800.0,
+      "sens": 0.25,
+      "edpi": 200.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 80
+    },
+    {
+      "team": "T1",
+      "player": "Meteor",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 1.2,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "T1",
+      "player": "BuZz",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.4,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "T1",
+      "player": "xccurate",
+      "hz": 2000.0,
+      "dpi": 400.0,
+      "sens": 0.59,
+      "edpi": 236.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "T1",
+      "player": "stax",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.215,
+      "edpi": 172.0,
+      "scopedSens": 0.9,
+      "resolution": "RTX 2080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "T1",
+      "player": "Carpe",
+      "hz": 4000.0,
+      "dpi": 900.0,
+      "sens": 0.234,
+      "edpi": 210.6,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080",
+      "resultsScore": null
+    },
+    {
+      "team": "T1",
+      "player": "Munchkin",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.35,
+      "edpi": 280.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "T1",
+      "player": "iZu",
+      "hz": 2000.0,
+      "dpi": 800.0,
+      "sens": 0.326,
+      "edpi": 260.8,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "KRÜ Esports",
+      "player": "Less",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.32,
+      "edpi": 256.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4070 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "KRÜ Esports",
+      "player": "mwzera",
+      "hz": 2000.0,
+      "dpi": 800.0,
+      "sens": 0.36,
+      "edpi": 288.0,
+      "scopedSens": 0.9,
+      "resolution": "RTX 4070",
+      "resultsScore": null
+    },
+    {
+      "team": "KRÜ Esports",
+      "player": "Saadhak",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.25,
+      "edpi": 200.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4070 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "KRÜ Esports",
+      "player": "silentzz",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.4,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "KRÜ Esports",
+      "player": "ponix",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.34,
+      "edpi": 272.0,
+      "scopedSens": 0.8,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "NRG",
+      "player": "ethos",
+      "hz": 2000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 0.69,
+      "resolution": "RTX 3090",
+      "resultsScore": 75
+    },
+    {
+      "team": "NRG",
+      "player": "autimatic",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.11,
+      "edpi": 176.0,
+      "scopedSens": 1.1,
+      "resolution": "RTX 3080",
+      "resultsScore": 75
+    },
+    {
+      "team": "NRG",
+      "player": "nitr0",
+      "hz": 500.0,
+      "dpi": 400.0,
+      "sens": 0.7,
+      "edpi": 280.0,
+      "scopedSens": 1.04,
+      "resolution": "RTX 4080",
+      "resultsScore": 75
+    },
+    {
+      "team": "NRG",
+      "player": "Ethan",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.58,
+      "edpi": 232.0,
+      "scopedSens": 0.8,
+      "resolution": "RTX 3080",
+      "resultsScore": 75
+    },
+    {
+      "team": "NRG",
+      "player": "s0m",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.8,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4090",
+      "resultsScore": 75
+    },
+    {
+      "team": "NRG",
+      "player": "Keiko",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.25,
+      "edpi": 200.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 5080",
+      "resultsScore": 75
+    },
+    {
+      "team": "NRG",
+      "player": "mada",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.37,
+      "edpi": 296.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 75
+    },
+    {
+      "team": "NRG",
+      "player": "brawk",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.2,
+      "edpi": 160.0,
+      "scopedSens": null,
+      "resolution": "RTX 5080",
+      "resultsScore": 75
+    },
+    {
+      "team": "Shopify Rebellion",
+      "player": "sarah",
+      "hz": 8000.0,
+      "dpi": 1600.0,
+      "sens": 0.13,
+      "edpi": 208.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Shopify Rebellion",
+      "player": "meL",
+      "hz": 8000.0,
+      "dpi": 800.0,
+      "sens": 0.321,
+      "edpi": 256.8,
+      "scopedSens": 1.0,
+      "resolution": "RTX 5080",
+      "resultsScore": null
+    },
+    {
+      "team": "ZETA DIVISION",
+      "player": "Xdll",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.235,
+      "edpi": 188.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "ZETA DIVISION",
+      "player": "SugarZ3ro",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.225,
+      "edpi": 180.0,
+      "scopedSens": 0.9,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "ZETA DIVISION",
+      "player": "Laz",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.136,
+      "edpi": 217.6,
+      "scopedSens": 0.75,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Team Liquid",
+      "player": "MiniBoo",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.32,
+      "edpi": 256.0,
+      "scopedSens": 1.05,
+      "resolution": "",
+      "resultsScore": 79
+    },
+    {
+      "team": "Team Liquid",
+      "player": "nAts",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.49,
+      "edpi": 392.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2060 Super",
+      "resultsScore": 79
+    },
+    {
+      "team": "Team Liquid",
+      "player": "ShahZaM",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.265,
+      "edpi": 212.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3090",
+      "resultsScore": 79
+    },
+    {
+      "team": "Team Liquid",
+      "player": "frttt",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.755,
+      "edpi": 1208.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4090",
+      "resultsScore": 79
+    },
+    {
+      "team": "Team Liquid",
+      "player": "Mendo",
+      "hz": 1000.0,
+      "dpi": 450.0,
+      "sens": 0.55,
+      "edpi": 247.5,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4080",
+      "resultsScore": 79
+    },
+    {
+      "team": "Team Liquid",
+      "player": "bizerra",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.26,
+      "edpi": 208.0,
+      "scopedSens": null,
+      "resolution": "RTX 4080 Super",
+      "resultsScore": 79
+    },
+    {
+      "team": "Team Liquid",
+      "player": "joojina",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.4,
+      "edpi": 320.0,
+      "scopedSens": null,
+      "resolution": "RTX 4080 Super",
+      "resultsScore": 79
+    },
+    {
+      "team": "Team Liquid",
+      "player": "kamo",
+      "hz": 2000.0,
+      "dpi": 500.0,
+      "sens": 0.48,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 79
+    },
+    {
+      "team": "Team Liquid",
+      "player": "purp0",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.245,
+      "edpi": 196.0,
+      "scopedSens": 0.8,
+      "resolution": "",
+      "resultsScore": 79
+    },
+    {
+      "team": "Team Liquid",
+      "player": "Wayne",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.48,
+      "edpi": 384.0,
+      "scopedSens": 0.8,
+      "resolution": "",
+      "resultsScore": 79
+    },
+    {
+      "team": "MIBR",
+      "player": "Zekken",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.175,
+      "edpi": 280.0,
+      "scopedSens": 0.8,
+      "resolution": "RTX 3070 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "MIBR",
+      "player": "aspas",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.4,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4070 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "MIBR",
+      "player": "Sacy",
+      "hz": 2000.0,
+      "dpi": 800.0,
+      "sens": 0.48,
+      "edpi": 384.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4070 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "MIBR",
+      "player": "nzr",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.45,
+      "edpi": 360.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2060 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "MIBR",
+      "player": "Mazino",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.17,
+      "edpi": 272.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080",
+      "resultsScore": null
+    },
+    {
+      "team": "MIBR",
+      "player": "tex",
+      "hz": 2000.0,
+      "dpi": 800.0,
+      "sens": 0.22,
+      "edpi": 176.0,
+      "scopedSens": 1.2,
+      "resolution": "RTX 3080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "MIBR",
+      "player": "tteuw",
+      "hz": 1000.0,
+      "dpi": 2000.0,
+      "sens": 0.375,
+      "edpi": 750.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2060",
+      "resultsScore": null
+    },
+    {
+      "team": "MIBR",
+      "player": "Verno",
+      "hz": 1000.0,
+      "dpi": 3200.0,
+      "sens": 0.04,
+      "edpi": 128.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Bilibili Gaming",
+      "player": "Knight",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.17,
+      "edpi": 272.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Bilibili Gaming",
+      "player": "whzy",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.243,
+      "edpi": 388.8,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Bilibili Gaming",
+      "player": "rushia",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 1.1,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Bilibili Gaming",
+      "player": "Levius",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.2,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Bilibili Gaming",
+      "player": "nephh",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.39,
+      "edpi": 312.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Karmine Corp",
+      "player": "Suygetsu",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.23,
+      "edpi": 184.0,
+      "scopedSens": 1.1,
+      "resolution": "RTX 4070 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Karmine Corp",
+      "player": "Sheydos",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.83,
+      "edpi": 332.0,
+      "scopedSens": 1.1,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Karmine Corp",
+      "player": "Elite",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.32,
+      "edpi": 256.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Karmine Corp",
+      "player": "Lewn",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "FunPlus Phoenix",
+      "player": "sScary",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.18,
+      "edpi": 288.0,
+      "scopedSens": 1.1,
+      "resolution": "RTX 4080",
+      "resultsScore": null
+    },
+    {
+      "team": "FunPlus Phoenix",
+      "player": "BerLIN",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.41,
+      "edpi": 328.0,
+      "scopedSens": 1.3,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "FunPlus Phoenix",
+      "player": "AAAAY",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.214,
+      "edpi": 171.2,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "FunPlus Phoenix",
+      "player": "Life",
+      "hz": null,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Titan Esports Club",
+      "player": "Haodong",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.69,
+      "edpi": 276.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Titan Esports Club",
+      "player": "TvirusLuke",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.485,
+      "edpi": 388.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Titan Esports Club",
+      "player": "Abo",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.175,
+      "edpi": 280.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Team Vitality",
+      "player": "Chronicle",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.125,
+      "edpi": 200.0,
+      "scopedSens": 0.95,
+      "resolution": "",
+      "resultsScore": 100
+    },
+    {
+      "team": "Team Vitality",
+      "player": "Derke",
+      "hz": 2000.0,
+      "dpi": 400.0,
+      "sens": 0.74,
+      "edpi": 296.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2070 Super",
+      "resultsScore": 100
+    },
+    {
+      "team": "Team Vitality",
+      "player": "Jamppi",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.42,
+      "edpi": 336.0,
+      "scopedSens": 1.009,
+      "resolution": "RTX 2080 Ti",
+      "resultsScore": 100
+    },
+    {
+      "team": "Team Vitality",
+      "player": "UNFAKE",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3060 Ti",
+      "resultsScore": 100
+    },
+    {
+      "team": "Team Vitality",
+      "player": "Cyvoph",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 100
+    },
+    {
+      "team": "Team Vitality",
+      "player": "Sayonara",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 100
+    },
+    {
+      "team": "Team Vitality",
+      "player": "PROFEK",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.125,
+      "edpi": 200.0,
+      "scopedSens": null,
+      "resolution": "RTX 5080",
+      "resultsScore": 100
+    },
+    {
+      "team": "MOUZ",
+      "player": "Fizzy",
+      "hz": 8000.0,
+      "dpi": 1600.0,
+      "sens": 0.12,
+      "edpi": 192.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 92
+    },
+    {
+      "team": "Natus Vincere",
+      "player": "Shao",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.35,
+      "edpi": 280.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080 Super",
+      "resultsScore": 83
+    },
+    {
+      "team": "Natus Vincere",
+      "player": "ANGE1",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.5,
+      "edpi": 400.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080 Ti",
+      "resultsScore": 83
+    },
+    {
+      "team": "Natus Vincere",
+      "player": "Crazyface",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.28,
+      "edpi": 224.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4070 Ti",
+      "resultsScore": 83
+    },
+    {
+      "team": "Natus Vincere",
+      "player": "Filu",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.135,
+      "edpi": 216.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 83
+    },
+    {
+      "team": "Natus Vincere",
+      "player": "hiro",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 83
+    },
+    {
+      "team": "Natus Vincere",
+      "player": "sociablEE",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3070",
+      "resultsScore": 83
+    },
+    {
+      "team": "FURIA",
+      "player": "koalanoob",
+      "hz": 2000.0,
+      "dpi": 785.0,
+      "sens": 0.276,
+      "edpi": 216.66,
+      "scopedSens": 0.973,
+      "resolution": "RTX 3070",
+      "resultsScore": 97
+    },
+    {
+      "team": "FURIA",
+      "player": "artzin",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.23,
+      "edpi": 368.0,
+      "scopedSens": 0.78,
+      "resolution": "",
+      "resultsScore": 97
+    },
+    {
+      "team": "FURIA",
+      "player": "lucks",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.08,
+      "edpi": 128.0,
+      "scopedSens": 0.722,
+      "resolution": "",
+      "resultsScore": 97
+    },
+    {
+      "team": "FURIA",
+      "player": "nerve",
+      "hz": 8000.0,
+      "dpi": 800.0,
+      "sens": 0.226,
+      "edpi": 180.8,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 97
+    },
+    {
+      "team": "FURIA",
+      "player": "alym",
+      "hz": 2000.0,
+      "dpi": 800.0,
+      "sens": 0.245,
+      "edpi": 196.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": 97
+    },
+    {
+      "team": "Cloud9",
+      "player": "Zellsis",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.215,
+      "edpi": 172.0,
+      "scopedSens": 0.82,
+      "resolution": "RTX 5080",
+      "resultsScore": null
+    },
+    {
+      "team": "Cloud9",
+      "player": "Xeppaa",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.35,
+      "edpi": 280.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 5080",
+      "resultsScore": null
+    },
+    {
+      "team": "Cloud9",
+      "player": "penny",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.35,
+      "edpi": 280.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 5080",
+      "resultsScore": null
+    },
+    {
+      "team": "Cloud9",
+      "player": "OXY",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.23,
+      "edpi": 184.0,
+      "scopedSens": 0.914,
+      "resolution": "RTX 5080",
+      "resultsScore": null
+    },
+    {
+      "team": "Cloud9",
+      "player": "v1c",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.2,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 5080",
+      "resultsScore": null
+    },
+    {
+      "team": "Eternal Fire",
+      "player": "Brave",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.85,
+      "edpi": 340.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Eternal Fire",
+      "player": "Izzy",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.506,
+      "edpi": 202.4,
+      "scopedSens": 0.852,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "9z Team",
+      "player": "NagZet",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.58,
+      "edpi": 232.0,
+      "scopedSens": 1.0,
+      "resolution": "GTX 1060",
+      "resultsScore": null
+    },
+    {
+      "team": "9z Team",
+      "player": "Tacolilla",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.47,
+      "edpi": 376.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3070",
+      "resultsScore": null
+    },
+    {
+      "team": "9z Team",
+      "player": "delz1k",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.72,
+      "edpi": 288.0,
+      "scopedSens": 1.0,
+      "resolution": "GTX 1660",
+      "resultsScore": null
+    },
+    {
+      "team": "9z Team",
+      "player": "Klaus",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.36,
+      "edpi": 576.0,
+      "scopedSens": 1.144,
+      "resolution": "RTX 2070",
+      "resultsScore": null
+    },
+    {
+      "team": "TyLoo",
+      "player": "SLOWLY",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.157,
+      "edpi": 251.2,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "TyLoo",
+      "player": "splash",
+      "hz": 8000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "TyLoo",
+      "player": "COLDFISH",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.4,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "TyLoo",
+      "player": "Scales",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.35,
+      "edpi": 280.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "S2G",
+      "player": "reazy",
+      "hz": null,
+      "dpi": 800.0,
+      "sens": 0.22,
+      "edpi": 176.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "S2G",
+      "player": "batujnax",
+      "hz": 2000.0,
+      "dpi": 400.0,
+      "sens": 0.7,
+      "edpi": 280.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Ovation Esports",
+      "player": "Luzuh",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.541,
+      "edpi": 216.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Velocity Gaming",
+      "player": "Russ",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.38,
+      "edpi": 304.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3070 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Rex Regum Qeon",
+      "player": "Monyet",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.125,
+      "edpi": 200.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Rex Regum Qeon",
+      "player": "Jemkin",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.125,
+      "edpi": 200.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4080 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Rex Regum Qeon",
+      "player": "crazyguy",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.245,
+      "edpi": 196.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Rex Regum Qeon",
+      "player": "Kushy",
+      "hz": 2000.0,
+      "dpi": 1600.0,
+      "sens": 0.14,
+      "edpi": 224.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Rex Regum Qeon",
+      "player": "xffero",
+      "hz": null,
+      "dpi": 1600.0,
+      "sens": 0.125,
+      "edpi": 200.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "undefined",
+      "player": "Skadoodle",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.6,
+      "edpi": 240.0,
+      "scopedSens": null,
+      "resolution": "RTX 3080",
+      "resultsScore": null
+    },
+    {
+      "team": "undefined",
+      "player": "steel",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.45,
+      "edpi": 360.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4080",
+      "resultsScore": null
+    },
+    {
+      "team": "TBK Esports",
+      "player": "maestr0",
+      "hz": 1000.0,
+      "dpi": 3200.0,
+      "sens": 0.13,
+      "edpi": 416.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4070 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "BOOM Esports",
+      "player": "d3ffo",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.406,
+      "edpi": 324.8,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Galakticos",
+      "player": "glovee",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.4,
+      "edpi": 160.0,
+      "scopedSens": 1.1,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Barca Esports",
+      "player": "Fit1nho",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.314,
+      "edpi": 251.2,
+      "scopedSens": null,
+      "resolution": "RTX 5080",
+      "resultsScore": null
+    },
+    {
+      "team": "Wolves Esports",
+      "player": "yosemite",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Wolves Esports",
+      "player": "juicy",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.345,
+      "edpi": 276.0,
+      "scopedSens": 0.885,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Wolves Esports",
+      "player": "SiuFatBB",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.21,
+      "edpi": 168.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Wolves Esports",
+      "player": "Spring",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.19,
+      "edpi": 304.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Twisted Minds",
+      "player": "Jesse",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.346,
+      "edpi": 276.8,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "M80",
+      "player": "dephh",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.27,
+      "edpi": 216.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "ALTERNATE aTTaX",
+      "player": "stavros",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.19,
+      "edpi": 304.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4070 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "ALTERNATE aTTaX",
+      "player": "xanarchy",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.4325,
+      "edpi": 346.0,
+      "scopedSens": 0.7,
+      "resolution": "RTX 4080",
+      "resultsScore": null
+    },
+    {
+      "team": "ALTERNATE aTTaX",
+      "player": "BennY",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.315,
+      "edpi": 252.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "ALTERNATE aTTaX",
+      "player": "AdrianL",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "ALTERNATE aTTaX",
+      "player": "Jini",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.2,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4060 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "KPI Gaming",
+      "player": "7ssk7",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.11,
+      "edpi": 176.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Mandatory",
+      "player": "keloqz",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.44,
+      "edpi": 176.0,
+      "scopedSens": 1.0,
+      "resolution": "GTX 1060",
+      "resultsScore": null
+    },
+    {
+      "team": "Mandatory",
+      "player": "Shin",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.525,
+      "edpi": 210.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Mandatory",
+      "player": "nataNk",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.175,
+      "edpi": 280.0,
+      "scopedSens": 1.2,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Mandatory",
+      "player": "TakaS",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.48,
+      "edpi": 192.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Mandatory",
+      "player": "kAdavra",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.415,
+      "edpi": 332.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "RED Canids",
+      "player": "DRAGziKW",
+      "hz": 2000.0,
+      "dpi": 1600.0,
+      "sens": 0.14,
+      "edpi": 224.0,
+      "scopedSens": 1.002,
+      "resolution": "RTX 4060",
+      "resultsScore": null
+    },
+    {
+      "team": "RED Canids",
+      "player": "rglmeister",
+      "hz": 2000.0,
+      "dpi": 1600.0,
+      "sens": 0.185,
+      "edpi": 296.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4070",
+      "resultsScore": null
+    },
+    {
+      "team": "RED Canids",
+      "player": "Urango",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.11,
+      "edpi": 176.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3060 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "RED Canids",
+      "player": "Skz",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.175,
+      "edpi": 280.0,
+      "scopedSens": 0.994,
+      "resolution": "RTX 4060",
+      "resultsScore": null
+    },
+    {
+      "team": "RED Canids",
+      "player": "lowz",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 0.8,
+      "resolution": "RTX 2060",
+      "resultsScore": null
+    },
+    {
+      "team": "RED Canids",
+      "player": "tinchoff",
+      "hz": 4000.0,
+      "dpi": 400.0,
+      "sens": 0.88,
+      "edpi": 352.0,
+      "scopedSens": 1.0,
+      "resolution": "GTX 1060",
+      "resultsScore": null
+    },
+    {
+      "team": "UCAM Esports Club",
+      "player": "B1sk",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.47,
+      "edpi": 376.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "FULL SENSE",
+      "player": "Crws",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3070",
+      "resultsScore": null
+    },
+    {
+      "team": "FULL SENSE",
+      "player": "JohnOlsen",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "FULL SENSE",
+      "player": "LAMMYSNAX",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.244,
+      "edpi": 195.2,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "FULL SENSE",
+      "player": "JitBoyS",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.5,
+      "edpi": 400.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "FULL SENSE",
+      "player": "Primmie",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.4,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3060",
+      "resultsScore": null
+    },
+    {
+      "team": "Team Secret",
+      "player": "JessieVash",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.42,
+      "edpi": 336.0,
+      "scopedSens": 0.91,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Team Secret",
+      "player": "Sylvan",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.27,
+      "edpi": 216.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Team Secret",
+      "player": "aplycs",
+      "hz": 8000.0,
+      "dpi": 1600.0,
+      "sens": 0.095,
+      "edpi": 152.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Team Secret",
+      "player": "kellyS",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Team Secret",
+      "player": "ZesBeeW",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.63,
+      "edpi": 252.0,
+      "scopedSens": 0.852,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "FENNEL",
+      "player": "GON",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.08,
+      "edpi": 128.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "FENNEL",
+      "player": "Aace",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.32,
+      "edpi": 128.0,
+      "scopedSens": 0.78,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "FENNEL",
+      "player": "Hals",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.276,
+      "edpi": 220.8,
+      "scopedSens": 0.789,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "FENNEL",
+      "player": "MrTenzouEz",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.41,
+      "edpi": 164.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Global Esports",
+      "player": "Deryeon",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.13,
+      "edpi": 208.0,
+      "scopedSens": 1.15,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Global Esports",
+      "player": "Autumn",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.113,
+      "edpi": 180.8,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Global Esports",
+      "player": "PatMen",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.125,
+      "edpi": 200.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Fokus Clan",
+      "player": "Kuba",
+      "hz": 2000.0,
+      "dpi": 400.0,
+      "sens": 0.4,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Fokus Clan",
+      "player": "SerialKiller",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.055,
+      "edpi": 88.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "CGN Esports",
+      "player": "Zyppan",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.24,
+      "edpi": 192.0,
+      "scopedSens": 1.0,
+      "resolution": "GTX 1080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "CGN Esports",
+      "player": "Vince",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.23,
+      "edpi": 184.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "CGN Esports",
+      "player": "kovaQ",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.5,
+      "edpi": 200.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4060 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Corinthians",
+      "player": "liazzi",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.6,
+      "edpi": 480.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Corinthians",
+      "player": "Pollo",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.8,
+      "edpi": 1280.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Corinthians",
+      "player": "Shionxy",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.28,
+      "edpi": 224.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Corinthians",
+      "player": "Tkzin",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 0.88,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Team RA’AD",
+      "player": "Shniider",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.6,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Team RA’AD",
+      "player": "Skanoodles",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.36,
+      "edpi": 288.0,
+      "scopedSens": 1.1,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Team RA’AD",
+      "player": "Shalaby",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.35,
+      "edpi": 280.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Los Grandes",
+      "player": "mazin",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.35,
+      "edpi": 280.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4070",
+      "resultsScore": null
+    },
+    {
+      "team": "Los Grandes",
+      "player": "jzz",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3060 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Keyd Stars",
+      "player": "b4rtiN",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.629,
+      "edpi": 251.6,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Enterprise Esports",
+      "player": "Magnum",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.242,
+      "edpi": 96.8,
+      "scopedSens": 0.9,
+      "resolution": "RTX 2060",
+      "resultsScore": null
+    },
+    {
+      "team": "JD Gaming",
+      "player": "Yuicaw",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.215,
+      "edpi": 172.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "JD Gaming",
+      "player": "coconut",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.2,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "MIBR Academy",
+      "player": "Teddy",
+      "hz": 2000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "MIBR Academy",
+      "player": "Kenkayyy",
+      "hz": 2000.0,
+      "dpi": 1600.0,
+      "sens": 0.2,
+      "edpi": 320.0,
+      "scopedSens": 1.25,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Crazy Raccoon",
+      "player": "neth",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.2,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Gentle Mates",
+      "player": "marteen",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.06,
+      "edpi": 96.0,
+      "scopedSens": 1.587,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Gentle Mates",
+      "player": "starxo",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.39,
+      "edpi": 312.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 5080",
+      "resultsScore": null
+    },
+    {
+      "team": "Gentle Mates",
+      "player": "beyAz",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.122,
+      "edpi": 195.2,
+      "scopedSens": 0.9,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Gentle Mates",
+      "player": "Click",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.35,
+      "edpi": 280.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Gentle Mates",
+      "player": "Minny",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Gentle Mates",
+      "player": "bipo",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.39,
+      "edpi": 312.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "GODSENT",
+      "player": "Meddo",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.25,
+      "edpi": 200.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "REJECT",
+      "player": "Dep",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "REJECT",
+      "player": "Jremy",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.2,
+      "edpi": 320.0,
+      "scopedSens": null,
+      "resolution": "RTX 3080",
+      "resultsScore": null
+    },
+    {
+      "team": "DetonatioN FocusMe",
+      "player": "Meiy",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.175,
+      "edpi": 140.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4090",
+      "resultsScore": null
+    },
+    {
+      "team": "Evil Geniuses",
+      "player": "C0M",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.2,
+      "edpi": 160.0,
+      "scopedSens": 0.9,
+      "resolution": "RTX 3070",
+      "resultsScore": null
+    },
+    {
+      "team": "Evil Geniuses",
+      "player": "dgzin",
+      "hz": 2000.0,
+      "dpi": 400.0,
+      "sens": 0.25,
+      "edpi": 100.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2070 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Evil Geniuses",
+      "player": "supamen",
+      "hz": 2000.0,
+      "dpi": 800.0,
+      "sens": 0.284,
+      "edpi": 227.2,
+      "scopedSens": 0.85,
+      "resolution": "RTX 5080",
+      "resultsScore": null
+    },
+    {
+      "team": "Evil Geniuses",
+      "player": "okeanos",
+      "hz": 8000.0,
+      "dpi": 1600.0,
+      "sens": 0.09,
+      "edpi": 144.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Evil Geniuses",
+      "player": "bao",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.16,
+      "edpi": 256.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "BBL Esports",
+      "player": "Lar0k",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.4,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "BBL Esports",
+      "player": "Loita",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.25,
+      "edpi": 200.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4080",
+      "resultsScore": null
+    },
+    {
+      "team": "BBL Esports",
+      "player": "lovers rock",
+      "hz": 2000.0,
+      "dpi": 1600.0,
+      "sens": 0.128,
+      "edpi": 204.8,
+      "scopedSens": 0.8,
+      "resolution": "RTX 4070 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "BBL Esports",
+      "player": "Rosé",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.23,
+      "edpi": 184.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Team Envy",
+      "player": "Demon1",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 5080",
+      "resultsScore": null
+    },
+    {
+      "team": "Team Envy",
+      "player": "keznit",
+      "hz": 2000.0,
+      "dpi": 800.0,
+      "sens": 0.346,
+      "edpi": 276.8,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Team Envy",
+      "player": "Rossy",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.155,
+      "edpi": 248.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3070",
+      "resultsScore": null
+    },
+    {
+      "team": "Team Envy",
+      "player": "BabyJ",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.098,
+      "edpi": 156.8,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Team Envy",
+      "player": "Eggster",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.15,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4080 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Team Envy",
+      "player": "canezerra",
+      "hz": 2000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Team Envy",
+      "player": "Poppin",
+      "hz": 1000.0,
+      "dpi": 3200.0,
+      "sens": 0.045,
+      "edpi": 144.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 5080",
+      "resultsScore": null
+    },
+    {
+      "team": "NOEZ FOXX",
+      "player": "Fisker",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.35,
+      "edpi": 280.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "JiJieHao",
+      "player": "tixx",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.14,
+      "edpi": 224.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Nongshim RedForce",
+      "player": "Rb",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.7,
+      "edpi": 280.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3070",
+      "resultsScore": null
+    },
+    {
+      "team": "Nongshim RedForce",
+      "player": "Xross",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.27,
+      "edpi": 216.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Nongshim RedForce",
+      "player": "Dambi",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.175,
+      "edpi": 280.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Nongshim RedForce",
+      "player": "Francis",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.39,
+      "edpi": 312.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Nongshim RedForce",
+      "player": "Ivy",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.125,
+      "edpi": 200.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Dragon Ranger Gaming",
+      "player": "vo0kashu",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.211,
+      "edpi": 168.8,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3070",
+      "resultsScore": null
+    },
+    {
+      "team": "Dragon Ranger Gaming",
+      "player": "Nicc",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.27,
+      "edpi": 216.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Joblife",
+      "player": "Enzo",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.314,
+      "edpi": 251.2,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Joblife",
+      "player": "Doma",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.25,
+      "edpi": 200.0,
+      "scopedSens": 0.875,
+      "resolution": "RTX 2080 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Joblife",
+      "player": "runneR",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.44,
+      "edpi": 176.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Joblife",
+      "player": "chiwa",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.25,
+      "edpi": 200.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Riddle Order",
+      "player": "JoXJo",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.355,
+      "edpi": 284.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Riddle Order",
+      "player": "Seoldam",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.145,
+      "edpi": 232.0,
+      "scopedSens": 0.95,
+      "resolution": "RTX 3080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Eintracht Frankfurt",
+      "player": "Felix",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.34,
+      "edpi": 272.0,
+      "scopedSens": 0.71,
+      "resolution": "RTX 3070 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Eintracht Frankfurt",
+      "player": "azury",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 1.1,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Eintracht Frankfurt",
+      "player": "stev0rr",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.24,
+      "edpi": 192.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4080",
+      "resultsScore": null
+    },
+    {
+      "team": "Maryville Esports",
+      "player": "ec1s",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.314,
+      "edpi": 251.2,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080",
+      "resultsScore": null
+    },
+    {
+      "team": "Maryville Esports",
+      "player": "Ange",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.16,
+      "edpi": 256.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Maryville Esports",
+      "player": "geeza",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.2,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2070 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "YFP Gaming",
+      "player": "stellar",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3070",
+      "resultsScore": null
+    },
+    {
+      "team": "YFP Gaming",
+      "player": "jakee",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.215,
+      "edpi": 172.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "YFP Gaming",
+      "player": "bdog",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.117,
+      "edpi": 187.2,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "GIANTX",
+      "player": "Cloud",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.35,
+      "edpi": 280.0,
+      "scopedSens": 1.0,
+      "resolution": "GTX 1080",
+      "resultsScore": null
+    },
+    {
+      "team": "GIANTX",
+      "player": "tomaszy",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.63,
+      "edpi": 252.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "GIANTX",
+      "player": "GRUBINHO",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.135,
+      "edpi": 216.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "GIANTX",
+      "player": "westside",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.12,
+      "edpi": 192.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3050",
+      "resultsScore": null
+    },
+    {
+      "team": "GIANTX",
+      "player": "ara",
+      "hz": null,
+      "dpi": 800.0,
+      "sens": 0.2,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "GIANTX",
+      "player": "Flickless",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.314,
+      "edpi": 251.2,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Murash Gaming",
+      "player": "TENNN",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.288,
+      "edpi": 230.4,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Murash Gaming",
+      "player": "Reita",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.15,
+      "edpi": 240.0,
+      "scopedSens": 0.9,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Murash Gaming",
+      "player": "SyouTa",
+      "hz": null,
+      "dpi": 800.0,
+      "sens": 0.355,
+      "edpi": 284.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Xipto Esports",
+      "player": "Riza",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.11,
+      "edpi": 176.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "NEXGA",
+      "player": "Hakka",
+      "hz": 8000.0,
+      "dpi": 800.0,
+      "sens": 0.27,
+      "edpi": 216.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Kizuna Esports",
+      "player": "SHINSEI",
+      "hz": 4000.0,
+      "dpi": 1000.0,
+      "sens": 0.35,
+      "edpi": 350.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "DRX Changers",
+      "player": "SereNa",
+      "hz": 8000.0,
+      "dpi": 800.0,
+      "sens": 0.445,
+      "edpi": 356.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "DRX Changers",
+      "player": "miya",
+      "hz": 2000.0,
+      "dpi": 800.0,
+      "sens": 0.35,
+      "edpi": 280.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Elevate",
+      "player": "v1nNy",
+      "hz": null,
+      "dpi": 800.0,
+      "sens": 0.32,
+      "edpi": 256.0,
+      "scopedSens": null,
+      "resolution": "RTX 2070 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "LAZE",
+      "player": "Dzii",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.275,
+      "edpi": 220.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Trace Esports",
+      "player": "biank",
+      "hz": null,
+      "dpi": 800.0,
+      "sens": 0.314,
+      "edpi": 251.2,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Trace Esports",
+      "player": "LuoK1ng",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.6,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Trace Esports",
+      "player": "FengF",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.27,
+      "edpi": 216.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Trace Esports",
+      "player": "deLb",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.206,
+      "edpi": 164.8,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Trace Esports",
+      "player": "Viva",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.285,
+      "edpi": 228.0,
+      "scopedSens": 0.88,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "T1 Academy",
+      "player": "Pkm",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.165,
+      "edpi": 264.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "2GAME ESPORTS",
+      "player": "ambitioN",
+      "hz": 8000.0,
+      "dpi": 1600.0,
+      "sens": 0.09,
+      "edpi": 144.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4070",
+      "resultsScore": null
+    },
+    {
+      "team": "2GAME ESPORTS",
+      "player": "frz",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.32,
+      "edpi": 256.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2070 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "2GAME ESPORTS",
+      "player": "lz",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.4,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "2GAME ESPORTS",
+      "player": "gobera",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "2GAME ESPORTS",
+      "player": "pryze",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.27,
+      "edpi": 240.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "All Gamers",
+      "player": "Lsn",
+      "hz": 1000.0,
+      "dpi": 600.0,
+      "sens": 0.326,
+      "edpi": 195.6,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "All Gamers",
+      "player": "K1ra",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.27,
+      "edpi": 216.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "XLG Esports",
+      "player": "Lysoar",
+      "hz": 8000.0,
+      "dpi": 800.0,
+      "sens": 0.25,
+      "edpi": 200.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "XLG Esports",
+      "player": "happywei",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.712,
+      "edpi": 569.6,
+      "scopedSens": 1.15,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "XLG Esports",
+      "player": "Rarga",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.35,
+      "edpi": 560.0,
+      "scopedSens": 0.8,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Cubert Academy",
+      "player": "nightz",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.175,
+      "edpi": 280.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Winthrop University",
+      "player": "governor",
+      "hz": 4000.0,
+      "dpi": 1200.0,
+      "sens": 0.4,
+      "edpi": 480.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3070 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Winthrop University",
+      "player": "infiltrator",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.27,
+      "edpi": 216.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "ShindeN",
+      "player": "vaiZ",
+      "hz": 2000.0,
+      "dpi": 800.0,
+      "sens": 0.24,
+      "edpi": 192.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "ShindeN",
+      "player": "snw",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.4,
+      "edpi": 320.0,
+      "scopedSens": 0.8,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "ShindeN",
+      "player": "David",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Motiv Esports",
+      "player": "sushiboys",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.37,
+      "edpi": 296.0,
+      "scopedSens": 0.9,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Motiv Esports",
+      "player": "Vera",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.154,
+      "edpi": 246.4,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Falcons Vega",
+      "player": "enerii",
+      "hz": 8000.0,
+      "dpi": 800.0,
+      "sens": 0.24,
+      "edpi": 192.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3060 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Falcons Vega",
+      "player": "Alexy",
+      "hz": 8000.0,
+      "dpi": 1600.0,
+      "sens": 0.15,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Falcons Vega",
+      "player": "Kamiyu",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.159,
+      "edpi": 254.4,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "DRX Academy",
+      "player": "Athan",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.27,
+      "edpi": 216.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "DRX Academy",
+      "player": "Yong",
+      "hz": 2000.0,
+      "dpi": 1600.0,
+      "sens": 0.095,
+      "edpi": 152.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "DRX Academy",
+      "player": "Kyra",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 0.9,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "DRX Academy",
+      "player": "apeX",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.25,
+      "edpi": 200.0,
+      "scopedSens": 1.1,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "DRX Academy",
+      "player": "Cloy",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.2,
+      "edpi": 160.0,
+      "scopedSens": 0.75,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "FENNEL Female",
+      "player": "suzu",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.14,
+      "edpi": 224.0,
+      "scopedSens": 0.7,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "FENNEL Female",
+      "player": "Moco",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.142,
+      "edpi": 227.2,
+      "scopedSens": 0.9,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "FENNEL Female",
+      "player": "YuRinChi",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.32,
+      "edpi": 256.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "ALGO Esports",
+      "player": "nukkye",
+      "hz": 2000.0,
+      "dpi": 1600.0,
+      "sens": 0.175,
+      "edpi": 280.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3090",
+      "resultsScore": null
+    },
+    {
+      "team": "2GAME ESPORTS Academy",
+      "player": "DeNaro",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.52,
+      "edpi": 208.0,
+      "scopedSens": 1.0,
+      "resolution": "GTX 1050 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Stellae Gaming",
+      "player": "sw",
+      "hz": 8000.0,
+      "dpi": 800.0,
+      "sens": 0.2,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Stellae Gaming",
+      "player": "guuih",
+      "hz": 2000.0,
+      "dpi": 800.0,
+      "sens": 0.23,
+      "edpi": 184.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Stellae Gaming",
+      "player": "Zanatsu",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.4,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Stellae Gaming",
+      "player": "Tisora",
+      "hz": 2000.0,
+      "dpi": 800.0,
+      "sens": 0.23,
+      "edpi": 184.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Stellae Gaming",
+      "player": "Siduzord",
+      "hz": 2000.0,
+      "dpi": 800.0,
+      "sens": 0.4,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "MIBR fe",
+      "player": "bstrdd",
+      "hz": 2000.0,
+      "dpi": 800.0,
+      "sens": 0.29,
+      "edpi": 232.0,
+      "scopedSens": null,
+      "resolution": "RTX 4080 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Team Solid",
+      "player": "kon4n",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.44,
+      "edpi": 352.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Team Solid",
+      "player": "havoc",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.33,
+      "edpi": 264.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Team Solid",
+      "player": "RAAFA",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.4,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Team Solid",
+      "player": "nevoy",
+      "hz": 8000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "NOVA Esports",
+      "player": "shirazi",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.32,
+      "edpi": 256.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "NOVA Esports",
+      "player": "heybay",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.089,
+      "edpi": 142.4,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "NOVA Esports",
+      "player": "monk",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.786,
+      "edpi": 628.8,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "NOVA Esports",
+      "player": "Ezeir",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.2,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "NOVA Esports",
+      "player": "Guang",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.42,
+      "edpi": 336.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "NOVA Esports",
+      "player": "Obone",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.3,
+      "edpi": 120.0,
+      "scopedSens": 1.03,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Any Questions Gaming",
+      "player": "S1Mon",
+      "hz": null,
+      "dpi": 800.0,
+      "sens": 0.43,
+      "edpi": 344.0,
+      "scopedSens": 0.963,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "PCIFIC Esports",
+      "player": "cNed",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080",
+      "resultsScore": null
+    },
+    {
+      "team": "PCIFIC Esports",
+      "player": "al0rante",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "PCIFIC Esports",
+      "player": "seven",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.135,
+      "edpi": 216.0,
+      "scopedSens": 0.87,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "100 Thieves GC",
+      "player": "misu",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.16,
+      "edpi": 256.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "yay",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.38,
+      "edpi": 304.0,
+      "scopedSens": 0.8,
+      "resolution": "RTX 3090",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "mindfreak",
+      "hz": 2000.0,
+      "dpi": 400.0,
+      "sens": 0.42,
+      "edpi": 168.0,
+      "scopedSens": 0.9,
+      "resolution": "RTX 3070",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "foxz",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.49,
+      "edpi": 392.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Patiphan",
+      "hz": 1000.0,
+      "dpi": 1400.0,
+      "sens": 0.5,
+      "edpi": 700.0,
+      "scopedSens": 0.92,
+      "resolution": "GTX 1080",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "BCJ",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.37,
+      "edpi": 296.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3070 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "tuyz",
+      "hz": 8000.0,
+      "dpi": 800.0,
+      "sens": 0.2,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4070 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Zander",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.08,
+      "edpi": 128.0,
+      "scopedSens": 0.9,
+      "resolution": "RTX 4090",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "derrek",
+      "hz": 2000.0,
+      "dpi": 800.0,
+      "sens": 0.34,
+      "edpi": 272.0,
+      "scopedSens": 0.9,
+      "resolution": "RTX 5080",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Toose",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.67,
+      "edpi": 536.0,
+      "scopedSens": 0.67,
+      "resolution": "RTX 4080 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Sayf",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.4,
+      "edpi": 320.0,
+      "scopedSens": 1.5,
+      "resolution": "RTX 3080",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "AslaN",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.6,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2070 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Shyy",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.32,
+      "edpi": 256.0,
+      "scopedSens": 1.0,
+      "resolution": "GTX 1660",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Marved",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.35,
+      "edpi": 280.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "soulcas",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.121,
+      "edpi": 193.6,
+      "scopedSens": 0.88,
+      "resolution": "RTX 3080",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Victor",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.275,
+      "edpi": 220.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "koldamenta",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "adverso",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.5,
+      "edpi": 200.0,
+      "scopedSens": 1.0,
+      "resolution": "GTX 1060",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "trexx",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.226,
+      "edpi": 180.8,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Mistic",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.24,
+      "edpi": 192.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "wippie",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.46,
+      "edpi": 736.0,
+      "scopedSens": 0.948,
+      "resolution": "RTX 2070 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "b0i",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.47,
+      "edpi": 752.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "LOGAN",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.175,
+      "edpi": 140.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "xms",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.45,
+      "edpi": 360.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "ngiN",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.244,
+      "edpi": 195.2,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "pAura",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.6,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2060 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "JUGi",
+      "hz": 1000.0,
+      "dpi": 700.0,
+      "sens": 0.251,
+      "edpi": 175.7,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Moose",
+      "hz": 8000.0,
+      "dpi": 800.0,
+      "sens": 0.33,
+      "edpi": 264.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4080 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Melser",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.56,
+      "edpi": 224.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2070 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Stewie2k",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.74,
+      "edpi": 296.0,
+      "scopedSens": 1.2,
+      "resolution": "RTX 4070 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "floppy",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.345,
+      "edpi": 276.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "ardiis",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.27,
+      "edpi": 216.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Sayaplayer",
+      "hz": 1000.0,
+      "dpi": 1000.0,
+      "sens": 0.339,
+      "edpi": 339.0,
+      "scopedSens": 0.9,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "dicey",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.32,
+      "edpi": 256.0,
+      "scopedSens": 1.0,
+      "resolution": "GTX 1080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "SoOn",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.23,
+      "edpi": 184.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "AvovA",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.165,
+      "edpi": 264.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4070 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "KRYPTIX",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.471,
+      "edpi": 188.4,
+      "scopedSens": 0.8,
+      "resolution": "RTX 3080",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "mitch",
+      "hz": 8000.0,
+      "dpi": 800.0,
+      "sens": 0.28,
+      "edpi": 224.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Redgar",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.27,
+      "edpi": 216.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Zeek",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.175,
+      "edpi": 280.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 5080",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Kiles",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.431,
+      "edpi": 344.8,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Rawkus",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.4,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "curry",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.12,
+      "edpi": 192.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3090",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "hoody",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.628,
+      "edpi": 251.2,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "neT",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.11,
+      "edpi": 176.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3060 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Kanpeki",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.32,
+      "edpi": 256.0,
+      "scopedSens": 1.0,
+      "resolution": "GTX 1080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Drone",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.34,
+      "edpi": 251.2,
+      "scopedSens": 1.0,
+      "resolution": "GTX 1080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Will",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.4,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "phaze",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.4,
+      "edpi": 320.0,
+      "scopedSens": 1.1,
+      "resolution": "RTX 4070 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Wardell",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.691,
+      "edpi": 260.8,
+      "scopedSens": 1.15,
+      "resolution": "RTX 3090",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Subroza",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.278,
+      "edpi": 222.4,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3090",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "lowel",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.566,
+      "edpi": 226.4,
+      "scopedSens": 1.0,
+      "resolution": "RTX 5080",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "psalm",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.34,
+      "edpi": 272.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "aproto",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.31,
+      "edpi": 248.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "SEIDER",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.15,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "ZexRow",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.314,
+      "edpi": 251.2,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Surf",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.145,
+      "edpi": 232.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3070",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "seb",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.42,
+      "edpi": 168.0,
+      "scopedSens": 0.9,
+      "resolution": "RTX 2080 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Corey",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.486,
+      "edpi": 388.8,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "ZachaREEE",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.52,
+      "edpi": 416.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "paTiTek",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.35,
+      "edpi": 280.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Thwifo",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.28,
+      "edpi": 224.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3090",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Boostio",
+      "hz": 8000.0,
+      "dpi": 800.0,
+      "sens": 0.233,
+      "edpi": 186.4,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Dispenser",
+      "hz": 1000.0,
+      "dpi": 450.0,
+      "sens": 0.44,
+      "edpi": 198.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "BORKUM",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.65,
+      "edpi": 260.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4060 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "v1xen",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.45,
+      "edpi": 360.0,
+      "scopedSens": 1.0,
+      "resolution": "GTX 1070",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "heat",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.4,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4070 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "murizzz",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.45,
+      "edpi": 360.0,
+      "scopedSens": 0.82,
+      "resolution": "RTX 2070 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "exy",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.503,
+      "edpi": 201.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Esperanza",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.32,
+      "edpi": 256.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "SuperBusS",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.29,
+      "edpi": 232.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3070",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "ChAlalala",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.6,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3070",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "PTC",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.25,
+      "edpi": 200.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3070",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "MONSTEERR",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.4,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "jcStani",
+      "hz": null,
+      "dpi": 1600.0,
+      "sens": 0.2,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "gMd",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.45,
+      "edpi": 360.0,
+      "scopedSens": 0.85,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "NaturE",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.508,
+      "edpi": 406.4,
+      "scopedSens": 0.68,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "luckeRRR",
+      "hz": 8000.0,
+      "dpi": 800.0,
+      "sens": 0.39,
+      "edpi": 312.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "RECIDENT",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.25,
+      "edpi": 200.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "memset",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.39,
+      "edpi": 156.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Khalil",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.21,
+      "edpi": 336.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4070",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "AsLanM4shadoW",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.45,
+      "edpi": 180.0,
+      "scopedSens": 0.9,
+      "resolution": "RTX 2070",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Turko",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.6,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "jannyXD",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.52,
+      "edpi": 208.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3060",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "GatsH",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.27,
+      "edpi": 216.0,
+      "scopedSens": 0.906,
+      "resolution": "RTX 3060",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "disk0",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.525,
+      "edpi": 210.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Texta",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.7,
+      "edpi": 280.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Suggest",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.15,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "nico",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.4,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "fiveK",
+      "hz": 4000.0,
+      "dpi": 400.0,
+      "sens": 0.485,
+      "edpi": 194.0,
+      "scopedSens": 0.76,
+      "resolution": "RTX 2080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "russ",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.45,
+      "edpi": 360.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "TS",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.583,
+      "edpi": 233.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "hype",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.35,
+      "edpi": 280.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4080 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "iDex",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.35,
+      "edpi": 280.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2070",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "BraveAF",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.785,
+      "edpi": 314.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2060",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "k1Ng",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.38,
+      "edpi": 152.0,
+      "scopedSens": 0.95,
+      "resolution": "RTX 2080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "gtnziN",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.58,
+      "edpi": 232.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "GodDead",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.16,
+      "edpi": 256.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Bazzi",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.17,
+      "edpi": 272.0,
+      "scopedSens": 0.75,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Moothie",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.45,
+      "edpi": 180.0,
+      "scopedSens": 0.7,
+      "resolution": "RTX 3070 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "HyP",
+      "hz": 8000.0,
+      "dpi": 3200.0,
+      "sens": 0.087,
+      "edpi": 278.4,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Yacine",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.25,
+      "edpi": 200.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "jonba",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.27,
+      "edpi": 216.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3070",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Yurii",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3090",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Kongared",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.485,
+      "edpi": 388.0,
+      "scopedSens": 1.0,
+      "resolution": "GTX 1070",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "clear",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.12,
+      "edpi": 192.0,
+      "scopedSens": 0.7,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "allow",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.234,
+      "edpi": 187.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4080",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "garnetS",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.5,
+      "edpi": 400.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "H1ber",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.67,
+      "edpi": 268.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2060",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "neptuNo",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.28,
+      "edpi": 224.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 5080",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "PoPiFresH",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.39,
+      "edpi": 312.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3070",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "fl1pzjder",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.534,
+      "edpi": 213.6,
+      "scopedSens": 0.7,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "bucher",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.2,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Ambi",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.41,
+      "edpi": 164.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3060",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "qw1",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.6,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "ceNder",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.35,
+      "edpi": 140.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "MOLSI",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.16,
+      "edpi": 256.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "falltw",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.377,
+      "edpi": 301.6,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "eko",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.32,
+      "edpi": 256.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Trick",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.305,
+      "edpi": 244.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "iluri",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.32,
+      "edpi": 256.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "murii",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.375,
+      "edpi": 300.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Obnoks",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.333,
+      "edpi": 131.2,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "ChiaWei",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.11,
+      "edpi": 176.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Yassa",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.2,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "MOJJ",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.6,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "florescent",
+      "hz": 2000.0,
+      "dpi": 1600.0,
+      "sens": 0.175,
+      "edpi": 280.0,
+      "scopedSens": 0.722,
+      "resolution": "RTX 4070",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "DaviH",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.28,
+      "edpi": 224.0,
+      "scopedSens": 1.14,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "elllement",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.22,
+      "edpi": 352.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Sher1o",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.2,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "szimpli",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 0.887,
+      "resolution": "RTX 3080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Apoth",
+      "hz": null,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "mta",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "QutionerX",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.214,
+      "edpi": 171.2,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Kicks",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.27,
+      "edpi": 216.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Wailers",
+      "hz": 8000.0,
+      "dpi": 1600.0,
+      "sens": 0.125,
+      "edpi": 200.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "OLIZERA",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "aNguiSt",
+      "hz": 2000.0,
+      "dpi": 800.0,
+      "sens": 0.25,
+      "edpi": 200.0,
+      "scopedSens": 0.96,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Rap1d",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Rico",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 0.75,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Foxar",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.25,
+      "edpi": 200.0,
+      "scopedSens": 0.7,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "roxie",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.25,
+      "edpi": 200.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4070 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "icy",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.155,
+      "edpi": 248.0,
+      "scopedSens": 0.95,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "ban",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.2,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "astr0",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.33,
+      "edpi": 264.0,
+      "scopedSens": 1.5,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "kayle",
+      "hz": 8000.0,
+      "dpi": 800.0,
+      "sens": 0.25,
+      "edpi": 200.0,
+      "scopedSens": 1.1,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "aduka",
+      "hz": 8000.0,
+      "dpi": 1600.0,
+      "sens": 0.21,
+      "edpi": 336.0,
+      "scopedSens": 1.1,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Mojo",
+      "hz": 8000.0,
+      "dpi": 1600.0,
+      "sens": 0.3,
+      "edpi": 480.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "bryce",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.2,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Ender",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "shiba",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.3,
+      "edpi": 480.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "joshh",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.38,
+      "edpi": 304.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "ESMONDE",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.26,
+      "edpi": 208.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Kairo",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Reverie",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.28,
+      "edpi": 224.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Ender",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.2,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "FirstLove",
+      "hz": 2000.0,
+      "dpi": 1600.0,
+      "sens": 0.25,
+      "edpi": 400.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Goaster",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.4,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "TheBigFiz",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.41,
+      "edpi": 164.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Akumaaaaaaa",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.8,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Ache",
+      "hz": 8000.0,
+      "dpi": 1600.0,
+      "sens": 0.17,
+      "edpi": 272.0,
+      "scopedSens": 0.875,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "bes",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.284,
+      "edpi": 227.2,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Healing",
+      "hz": 8000.0,
+      "dpi": 800.0,
+      "sens": 0.343,
+      "edpi": 274.4,
+      "scopedSens": 1.1,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "SeoeuN",
+      "hz": 8000.0,
+      "dpi": 800.0,
+      "sens": 0.38,
+      "edpi": 304.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Aika",
+      "hz": 8000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "YuRiHaNa",
+      "hz": null,
+      "dpi": 400.0,
+      "sens": 0.565,
+      "edpi": 226.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "baddyG",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.33,
+      "edpi": 264.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "lenne",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.28,
+      "edpi": 224.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Alone",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.4,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Dingwei",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.117,
+      "edpi": 187.2,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Shion7",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "wLn",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.5,
+      "edpi": 400.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Sevkaan",
+      "hz": 8000.0,
+      "dpi": 1600.0,
+      "sens": 0.175,
+      "edpi": 280.0,
+      "scopedSens": 0.53,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "RockeT",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.25,
+      "edpi": 200.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "d3mur",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.25,
+      "edpi": 200.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "ninebody",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.45,
+      "edpi": 360.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Eren",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.2,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "AC",
+      "hz": 8000.0,
+      "dpi": 400.0,
+      "sens": 0.65,
+      "edpi": 260.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "kawaii",
+      "hz": 4000.0,
+      "dpi": 500.0,
+      "sens": 0.1,
+      "edpi": 50.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "CLZ",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.32,
+      "edpi": 256.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "flyuh",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.362,
+      "edpi": 289.6,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Jinboong",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "TZH",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Bunt",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.312,
+      "edpi": 249.6,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "XiYiJi",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.2,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "tdawgg",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.145,
+      "edpi": 232.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "HUYNH",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.32,
+      "edpi": 256.0,
+      "scopedSens": 0.82,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "zap",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.12,
+      "edpi": 192.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "ZachKappa",
+      "hz": 2000.0,
+      "dpi": 800.0,
+      "sens": 0.32,
+      "edpi": 256.0,
+      "scopedSens": 0.6,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Guardy",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.14,
+      "edpi": 224.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 5080",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Pika",
+      "hz": 8000.0,
+      "dpi": 1600.0,
+      "sens": 0.18,
+      "edpi": 288.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Pa1nt",
+      "hz": null,
+      "dpi": 1600.0,
+      "sens": 0.155,
+      "edpi": 248.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Paincakes",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.29,
+      "edpi": 232.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "spaz",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.41,
+      "edpi": 328.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Estrella",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.55,
+      "edpi": 220.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Lime",
+      "hz": 2000.0,
+      "dpi": 1600.0,
+      "sens": 0.171,
+      "edpi": 273.6,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Miko",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.175,
+      "edpi": 280.0,
+      "scopedSens": 0.722,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "R4M",
+      "hz": 8000.0,
+      "dpi": 800.0,
+      "sens": 0.38,
+      "edpi": 304.0,
+      "scopedSens": 0.97,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "VASQUEZ",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.2,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "AwayK",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.05,
+      "edpi": 80.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "YamZzi",
+      "hz": 2000.0,
+      "dpi": 400.0,
+      "sens": 0.52,
+      "edpi": 208.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "miNt",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.18,
+      "edpi": 288.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Midi",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Block",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.2,
+      "edpi": 160.0,
+      "scopedSens": 0.8,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "xenom",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.22,
+      "edpi": 176.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4080 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "n1zzy",
+      "hz": 4000.0,
+      "dpi": 800.0,
+      "sens": 0.666,
+      "edpi": 532.8,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Free Agent",
+      "player": "Persia",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.27,
+      "edpi": 216.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "TenZ",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.1,
+      "edpi": 160.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4090 Gaming X Trio",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "shroud",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.3,
+      "edpi": 240.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 5090",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "Kyedae",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.12,
+      "edpi": 192.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3090",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "iiTzTimmy",
+      "hz": 1000.0,
+      "dpi": 1800.0,
+      "sens": 0.19,
+      "edpi": 342.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "L1NK",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.24,
+      "edpi": 192.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "xand",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.25,
+      "edpi": 400.0,
+      "scopedSens": 0.9,
+      "resolution": "RTX 2070 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "sinatraa",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.387,
+      "edpi": 309.6,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4080 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "Recrent",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.33,
+      "edpi": 264.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 5090",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "JASONR",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.32,
+      "edpi": 256.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "Hiko",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.36,
+      "edpi": 576.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3090",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "brax",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.318,
+      "edpi": 508.8,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "n0thing",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.645,
+      "edpi": 258.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3090",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "Dizzy",
+      "hz": 2000.0,
+      "dpi": 800.0,
+      "sens": 0.35,
+      "edpi": 280.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4090",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "dafran",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.8,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3090",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "Drakonz",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.346,
+      "edpi": 274.8,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "Vorwenn",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.4,
+      "edpi": 320.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "ErycTriceps",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.14,
+      "edpi": 224.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080 Ti",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "zombs",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.54,
+      "edpi": 216.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 3080",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "Myth",
+      "hz": 1000.0,
+      "dpi": 700.0,
+      "sens": 0.225,
+      "edpi": 157.5,
+      "scopedSens": 0.554,
+      "resolution": "RTX 3080",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "Horcus",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.315,
+      "edpi": 252.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4090",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "aimdll",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.471,
+      "edpi": 188.4,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2060 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "Ninja",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.55,
+      "edpi": 220.0,
+      "scopedSens": 1.0,
+      "resolution": "RTX 4090",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "takej",
+      "hz": 1000.0,
+      "dpi": 1600.0,
+      "sens": 0.15,
+      "edpi": 240.0,
+      "scopedSens": 0.85,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "XAROLA",
+      "hz": 4000.0,
+      "dpi": 1600.0,
+      "sens": 0.2,
+      "edpi": 320.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "Doenmo",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.287,
+      "edpi": 229.6,
+      "scopedSens": 1.0,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "aco",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.8,
+      "edpi": 320.0,
+      "scopedSens": null,
+      "resolution": "",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "Fragstube",
+      "hz": 1000.0,
+      "dpi": 800.0,
+      "sens": 0.314,
+      "edpi": 251.2,
+      "scopedSens": null,
+      "resolution": "RTX 4080 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Content Creator",
+      "player": "Surugamonkey",
+      "hz": null,
+      "dpi": 1600.0,
+      "sens": 0.177,
+      "edpi": 283.2,
+      "scopedSens": 0.8,
+      "resolution": "RTX 4080 Super",
+      "resultsScore": null
+    },
+    {
+      "team": "Retired",
+      "player": "iNTRO",
+      "hz": 1000.0,
+      "dpi": 400.0,
+      "sens": 0.432,
+      "edpi": 172.8,
+      "scopedSens": 1.0,
+      "resolution": "RTX 2080",
+      "resultsScore": null
+    }
+  ],
+  "metrics": {
+    "totalPlayers": 599,
+    "edpiSummary": {
+      "mean": 253.11,
+      "median": 240.0,
+      "min": 50.0,
+      "max": 1280.0,
+      "p10": 160.0,
+      "p25": 192.0,
+      "p75": 283.6,
+      "p90": 346.8,
+      "iqr": 91.6,
+      "stdDev": 106.08,
+      "cvPercent": 41.91,
+      "mad": 48.0
+    },
+    "avgEdpi": 253.1118,
+    "dpiSummary": {
+      "uniqueDpiCount": 15,
+      "topDpi": [
+        {
+          "dpi": 800,
+          "count": 318
+        },
+        {
+          "dpi": 1600,
+          "count": 168
+        },
+        {
+          "dpi": 400,
+          "count": 92
+        },
+        {
+          "dpi": 3200,
+          "count": 4
+        },
+        {
+          "dpi": 500,
+          "count": 3
+        },
+        {
+          "dpi": 450,
+          "count": 2
+        },
+        {
+          "dpi": 700,
+          "count": 2
+        },
+        {
+          "dpi": 1000,
+          "count": 2
+        },
+        {
+          "dpi": 1400,
+          "count": 2
+        },
+        {
+          "dpi": 600,
+          "count": 1
+        }
+      ],
+      "prosByDpi": [
+        {
+          "dpi": 800,
+          "players": 318,
+          "avgEdpi": 259.4233,
+          "avgResultsScore": 86.2679,
+          "samplePlayers": [
+            "Jamppi",
+            "UNFAKE",
+            "Cyvoph",
+            "hfmi0dzjc9z7",
+            "CB",
+            "Smoggy",
+            "nobody",
+            "CHICHOO"
+          ]
+        },
+        {
+          "dpi": 1600,
+          "players": 168,
+          "avgEdpi": 253.6476,
+          "avgResultsScore": 86.2188,
+          "samplePlayers": [
+            "Chronicle",
+            "PROFEK",
+            "Sayonara",
+            "ZmjjKK",
+            "artzin",
+            "lucks",
+            "Fizzy",
+            "johnqt"
+          ]
+        },
+        {
+          "dpi": 400,
+          "players": 92,
+          "avgEdpi": 220.3435,
+          "avgResultsScore": 83.2308,
+          "samplePlayers": [
+            "Derke",
+            "SirMaza",
+            "cgrs",
+            "MaKo",
+            "BeYN",
+            "HYUNMIN",
+            "free1ng",
+            "JonahP"
+          ]
+        },
+        {
+          "dpi": 3200,
+          "players": 4,
+          "avgEdpi": 241.6,
+          "avgResultsScore": null,
+          "samplePlayers": [
+            "maestr0",
+            "HyP",
+            "Poppin",
+            "Verno"
+          ]
+        },
+        {
+          "dpi": 500,
+          "players": 3,
+          "avgEdpi": 180.0,
+          "avgResultsScore": 87.0,
+          "samplePlayers": [
+            "Wo0t",
+            "kamo",
+            "kawaii"
+          ]
+        },
+        {
+          "dpi": 1400,
+          "players": 2,
+          "avgEdpi": 532.0,
+          "avgResultsScore": 78.0,
+          "samplePlayers": [
+            "Asuna",
+            "Patiphan"
+          ]
+        },
+        {
+          "dpi": 450,
+          "players": 2,
+          "avgEdpi": 222.75,
+          "avgResultsScore": 79.0,
+          "samplePlayers": [
+            "Mendo",
+            "Dispenser"
+          ]
+        },
+        {
+          "dpi": 1000,
+          "players": 2,
+          "avgEdpi": 344.5,
+          "avgResultsScore": null,
+          "samplePlayers": [
+            "SHINSEI",
+            "Sayaplayer"
+          ]
+        },
+        {
+          "dpi": 700,
+          "players": 2,
+          "avgEdpi": 166.6,
+          "avgResultsScore": null,
+          "samplePlayers": [
+            "JUGi",
+            "Myth"
+          ]
+        },
+        {
+          "dpi": 900,
+          "players": 1,
+          "avgEdpi": 210.6,
+          "avgResultsScore": null,
+          "samplePlayers": [
+            "Carpe"
+          ]
+        },
+        {
+          "dpi": 2000,
+          "players": 1,
+          "avgEdpi": 750.0,
+          "avgResultsScore": null,
+          "samplePlayers": [
+            "tteuw"
+          ]
+        },
+        {
+          "dpi": 785,
+          "players": 1,
+          "avgEdpi": 216.66,
+          "avgResultsScore": 97.0,
+          "samplePlayers": [
+            "koalanoob"
+          ]
+        },
+        {
+          "dpi": 600,
+          "players": 1,
+          "avgEdpi": 195.6,
+          "avgResultsScore": null,
+          "samplePlayers": [
+            "Lsn"
+          ]
+        },
+        {
+          "dpi": 1200,
+          "players": 1,
+          "avgEdpi": 480.0,
+          "avgResultsScore": null,
+          "samplePlayers": [
+            "governor"
+          ]
+        },
+        {
+          "dpi": 1800,
+          "players": 1,
+          "avgEdpi": 342.0,
+          "avgResultsScore": null,
+          "samplePlayers": [
+            "iiTzTimmy"
+          ]
+        }
+      ]
+    },
+    "topEdpi": [
+      {
+        "edpi": 160,
+        "count": 59
+      },
+      {
+        "edpi": 240,
+        "count": 46
+      },
+      {
+        "edpi": 320,
+        "count": 36
+      },
+      {
+        "edpi": 200,
+        "count": 34
+      },
+      {
+        "edpi": 280,
+        "count": 33
+      },
+      {
+        "edpi": 255,
+        "count": 27
+      },
+      {
+        "edpi": 215,
+        "count": 24
+      },
+      {
+        "edpi": 225,
+        "count": 24
+      },
+      {
+        "edpi": 250,
+        "count": 24
+      },
+      {
+        "edpi": 190,
+        "count": 22
+      },
+      {
+        "edpi": 175,
+        "count": 14
+      },
+      {
+        "edpi": 210,
+        "count": 13
+      },
+      {
+        "edpi": 230,
+        "count": 13
+      },
+      {
+        "edpi": 185,
+        "count": 12
+      }
+    ],
+    "edpiDistribution": {
+      "muy baja (<160)": 31,
+      "baja (160-199)": 138,
+      "media-baja (200-239)": 117,
+      "media (240-279)": 130,
+      "media-alta (280-319)": 70,
+      "alta (>=320)": 113
+    },
+    "edpiBandSummary": [
+      {
+        "band": "baja (160-199)",
+        "players": 138,
+        "avgResultsScore": 84.8
+      },
+      {
+        "band": "media (240-279)",
+        "players": 130,
+        "avgResultsScore": 88.0
+      },
+      {
+        "band": "media-baja (200-239)",
+        "players": 117,
+        "avgResultsScore": 87.1429
+      },
+      {
+        "band": "alta (>=320)",
+        "players": 113,
+        "avgResultsScore": 85.0
+      },
+      {
+        "band": "media-alta (280-319)",
+        "players": 70,
+        "avgResultsScore": 85.6
+      },
+      {
+        "band": "muy baja (<160)",
+        "players": 31,
+        "avgResultsScore": 84.0
+      }
+    ],
+    "topTeamsByPlayerCount": [
+      {
+        "team": "Free Agent",
+        "players": 206,
+        "avgEdpi": 259.08,
+        "resultsScore": null
+      },
+      {
+        "team": "Content Creator",
+        "players": 28,
+        "avgEdpi": 278.4,
+        "resultsScore": null
+      },
+      {
+        "team": "Team Liquid",
+        "players": 10,
+        "avgEdpi": 366.35,
+        "resultsScore": 79
+      },
+      {
+        "team": "MIBR",
+        "players": 8,
+        "avgEdpi": 333.75,
+        "resultsScore": null
+      },
+      {
+        "team": "NRG",
+        "players": 8,
+        "avgEdpi": 228.0,
+        "resultsScore": 75
+      },
+      {
+        "team": "FUT Esports",
+        "players": 7,
+        "avgEdpi": 321.77,
+        "resultsScore": 80
+      },
+      {
+        "team": "Sentinels",
+        "players": 7,
+        "avgEdpi": 266.4,
+        "resultsScore": 90
+      },
+      {
+        "team": "Team Vitality",
+        "players": 7,
+        "avgEdpi": 238.86,
+        "resultsScore": 100
+      },
+      {
+        "team": "T1",
+        "players": 7,
+        "avgEdpi": 222.77,
+        "resultsScore": null
+      },
+      {
+        "team": "Team Envy",
+        "players": 7,
+        "avgEdpi": 197.94,
+        "resultsScore": null
+      },
+      {
+        "team": "G2 Esports",
+        "players": 7,
+        "avgEdpi": 192.0,
+        "resultsScore": 81
+      },
+      {
+        "team": "NOVA Esports",
+        "players": 6,
+        "avgEdpi": 273.87,
+        "resultsScore": null
+      }
+    ],
+    "topProsByIndex": [
+      {
+        "player": "UNFAKE",
+        "team": "Team Vitality",
+        "edpi": 240.0,
+        "resultsScore": 100,
+        "proIndex": 100.0
+      },
+      {
+        "player": "Cyvoph",
+        "team": "Team Vitality",
+        "edpi": 240.0,
+        "resultsScore": 100,
+        "proIndex": 100.0
+      },
+      {
+        "player": "Smoggy",
+        "team": "Edward Gaming",
+        "edpi": 248.0,
+        "resultsScore": 98,
+        "proIndex": 96.32
+      },
+      {
+        "player": "Lakia",
+        "team": "Gen.G",
+        "edpi": 240.0,
+        "resultsScore": 93,
+        "proIndex": 94.75
+      },
+      {
+        "player": "Boo",
+        "team": "Team Heretics",
+        "edpi": 232.0,
+        "resultsScore": 95,
+        "proIndex": 94.07
+      },
+      {
+        "player": "Wo0t",
+        "team": "Team Heretics",
+        "edpi": 250.0,
+        "resultsScore": 95,
+        "proIndex": 93.52
+      },
+      {
+        "player": "benjyfishy",
+        "team": "Team Heretics",
+        "edpi": 226.4,
+        "resultsScore": 95,
+        "proIndex": 92.54
+      },
+      {
+        "player": "reduxx",
+        "team": "Sentinels",
+        "edpi": 240.0,
+        "resultsScore": 90,
+        "proIndex": 92.5
+      },
+      {
+        "player": "Kyu",
+        "team": "Sentinels",
+        "edpi": 240.0,
+        "resultsScore": 90,
+        "proIndex": 92.5
+      },
+      {
+        "player": "Foxy9",
+        "team": "Gen.G",
+        "edpi": 251.2,
+        "resultsScore": 93,
+        "proIndex": 91.69
+      },
+      {
+        "player": "koalanoob",
+        "team": "FURIA",
+        "edpi": 216.66,
+        "resultsScore": 97,
+        "proIndex": 91.38
+      },
+      {
+        "player": "nobody",
+        "team": "Edward Gaming",
+        "edpi": 208.0,
+        "resultsScore": 98,
+        "proIndex": 89.77
+      },
+      {
+        "player": "RieNs",
+        "team": "Team Heretics",
+        "edpi": 216.0,
+        "resultsScore": 95,
+        "proIndex": 89.7
+      },
+      {
+        "player": "Chronicle",
+        "team": "Team Vitality",
+        "edpi": 200.0,
+        "resultsScore": 100,
+        "proIndex": 89.08
+      },
+      {
+        "player": "PROFEK",
+        "team": "Team Vitality",
+        "edpi": 200.0,
+        "resultsScore": 100,
+        "proIndex": 89.08
+      },
+      {
+        "player": "N4RRATE",
+        "team": "Sentinels",
+        "edpi": 256.0,
+        "resultsScore": 90,
+        "proIndex": 88.13
+      },
+      {
+        "player": "sociablEE",
+        "team": "Natus Vincere",
+        "edpi": 240.0,
+        "resultsScore": 83,
+        "proIndex": 87.25
+      },
+      {
+        "player": "CB",
+        "team": "Edward Gaming",
+        "edpi": 284.0,
+        "resultsScore": 98,
+        "proIndex": 86.49
+      },
+      {
+        "player": "valyn",
+        "team": "G2 Esports",
+        "edpi": 240.0,
+        "resultsScore": 81,
+        "proIndex": 85.75
+      },
+      {
+        "player": "alym",
+        "team": "FURIA",
+        "edpi": 196.0,
+        "resultsScore": 97,
+        "proIndex": 85.74
+      }
+    ],
+    "topResultsSegment": {
+      "count": 37,
+      "avgEdpi": 239.7908,
+      "edpiP25": 200.0,
+      "edpiP75": 284.0,
+      "samplePlayers": [
+        "ZmjjKK",
+        "Smoggy",
+        "CHICHOO",
+        "nobody",
+        "hfmi0dzjc9z7",
+        "CB",
+        "benjyfishy",
+        "SirMaza",
+        "Boo",
+        "RieNs",
+        "Wo0t",
+        "ComeBack"
+      ],
+      "teamsConsideredTop": [
+        "Edward Gaming",
+        "FURIA",
+        "Falcons Esports",
+        "Gen.G",
+        "MOUZ",
+        "Sentinels",
+        "Team Heretics",
+        "Team Vitality"
+      ],
+      "note": "resultsScore se aproxima con ranking de Top Teams de la misma página (con fallback manual)"
+    },
+    "eliteSegment": {
+      "count": 20,
+      "avgEdpi": 224.613,
+      "samplePlayers": [
+        "Smoggy",
+        "nobody",
+        "benjyfishy",
+        "SirMaza",
+        "Boo",
+        "RieNs",
+        "Wo0t",
+        "Lakia",
+        "Foxy9",
+        "ZynX",
+        "N4RRATE",
+        "reduxx"
+      ],
+      "criteria": "Team top + eDPI en rango intercuartil global"
+    },
+    "recommendation": {
+      "focus": "edpi",
+      "safeRange": {
+        "min": 192.0,
+        "max": 283.6
+      },
+      "proRange": {
+        "min": 160.0,
+        "max": 346.8
+      },
+      "center": 240.0,
+      "startPoints": [
+        {
+          "profile": "Control y precisión",
+          "edpi": 192.0,
+          "sensOptions": [
+            {
+              "dpi": 400,
+              "sens": 0.48
+            },
+            {
+              "dpi": 800,
+              "sens": 0.24
+            },
+            {
+              "dpi": 1600,
+              "sens": 0.12
+            }
+          ]
+        },
+        {
+          "profile": "Balanceado",
+          "edpi": 240.0,
+          "sensOptions": [
+            {
+              "dpi": 400,
+              "sens": 0.6
+            },
+            {
+              "dpi": 800,
+              "sens": 0.3
+            },
+            {
+              "dpi": 1600,
+              "sens": 0.15
+            }
+          ]
+        },
+        {
+          "profile": "Agresivo/flick",
+          "edpi": 283.6,
+          "sensOptions": [
+            {
+              "dpi": 400,
+              "sens": 0.709
+            },
+            {
+              "dpi": 800,
+              "sens": 0.355
+            },
+            {
+              "dpi": 1600,
+              "sens": 0.177
+            }
+          ]
+        }
+      ],
+      "microAdjustments": {
+        "slowDownPercent": -7,
+        "speedUpPercent": 7,
+        "note": "ajusta en bloques de ±5% a ±7% de eDPI y prueba 3-5 días antes de volver a tocar"
+      }
+    },
+    "sanityChecks": {
+      "wo0t": {
+        "player": "Wo0t",
+        "team": "Team Heretics",
+        "dpi": 500.0,
+        "sens": 0.5,
+        "edpi": 250.0
+      }
+    }
+  },
+  "notes": {
+    "resultsScore": "score por ranking Top Teams en la página + fallback manual"
+  }
+}
